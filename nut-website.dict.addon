@@ -63,6 +63,7 @@ Bieringer
 ByPass
 CBLimit
 CCC
+CERN
 CLOCAL
 COND
 CPUs
@@ -275,10 +276,12 @@ Nutify
 OAH
 OC
 ODH
+OHL
 OLHVT
 ONEAC
 ONF
 ONV
+OTA
 OUTDIR
 OV
 OffTime
@@ -309,11 +312,13 @@ PSD
 PSFn
 PSGPSER
 PSKxn
+PSRAM
 PSSENTR
 PV
 PWLv
 PXG
 Pac
+PeaNUT
 Pezzini
 PhaseWin
 Phoenixtec
@@ -452,6 +457,7 @@ TXD
 TXF
 TXV
 TXVxx
+Tailscale
 TapSwDly
 TapSwPh
 TeleCom
@@ -460,6 +466,7 @@ TeraStation
 Thecus
 ToddGreenfield
 Traceback
+TrueNAS
 Tx
 TxD
 TxHS
@@ -472,6 +479,7 @@ UID
 UIDA
 UNRAID
 UNV
+UPSLink
 UPScode
 UPSes
 UPSmon
@@ -501,6 +509,7 @@ WMNut
 WS
 WSE
 Wakeup
+Wi
 WinForms
 WinNUT
 WordFmt
@@ -943,6 +952,7 @@ unhide
 unistd
 unitidentify
 unpowered
+unraid
 unshutup
 upsc
 upscmd
