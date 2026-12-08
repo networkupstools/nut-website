@@ -725,7 +725,9 @@ Notes
 -----
 
 - Client authors: send updates on your releases to the NUT users mailing list.
-We will also put a link to you in the news section of the top page when things
-change.
+  We will also put a link to you in the news section of the top page when
+  things change.
 
 - If you know of a project which should be listed, please send in the URL.
+
+- Pull requests are welcome at https://github.com/networkupstools/nut-website/
