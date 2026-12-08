@@ -239,6 +239,15 @@ and media boxes. Runs as a standalone Python service or Docker container.
 
 * "wol"... "nut"... get it? :)
 
+[[wolnut-wrt]]
+link:https://github.com/dramikei/wolnut-wrt[wolnut-wrt]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Starting from link:https://github.com/hardwarehaven/wolnut/issues/51[issue
+#51 discussion in WOLNUT], a portable shell-based variant (busybox/POSIX sh)
+aiming for the smallest footprint and embedded systems, including a package
+ready for OpenWRT routers.
+
 
 MQTT
 ----
