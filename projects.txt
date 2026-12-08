@@ -488,6 +488,12 @@ Please note that this is different from the NUT for Windows effort maintained
 in the NUT code base itself to provide native builds of NUT programs and
 services for that platform.
 
+
+Hardware projects involving NUT
+-------------------------------
+
+This is an incomplete list of the hardware known to embed NUT.
+
 [[esp32-nut]]
 link:https://github.com/maverick1982/esp32-nut[ESP32 NUT Server Bridge (esp32-nut)]
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -526,11 +532,6 @@ link:https://github.com/aronreid/ups-to-esp32/blob/main/docs/tested-ups.md[teste
 The Rev A board design is published under CERN-OHL-S v2. The firmware also
 builds for generic ESP32-S3 dev boards, and assembled boards are sold at
 link:https://myupspal.com[myupspal.com].
-
-Hardware projects involving NUT
--------------------------------
-
-This is an incomplete list of the hardware known to embed NUT.
 
 link:http://www.dell.com/us/business/p/powervault-nx3500/pd[Dell PowerVault NX3500]
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
