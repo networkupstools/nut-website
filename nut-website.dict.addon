@@ -506,6 +506,7 @@ Vout
 WH
 WHAD
 WMNut
+WOL
 WS
 WSE
 Wakeup
@@ -981,6 +982,8 @@ webnut
 wf
 winnutclient
 winnutdotnet
+wol
+wolnut
 wordformat
 xC
 xCC

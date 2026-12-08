@@ -222,6 +222,24 @@ The link:http://sourceforge.net/projects/nagiosplug/[check_ups] plugin returns
 UPS status to the Nagios monitoring system using NUT.
 
 
+WOL (Wake-on-LAN)
+-----------------
+
+[[wolnut]]
+link:https://github.com/hardwarehaven/wolnut[WOLNUT]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+WOLNUT is a lightweight Python service designed to work alongside NUT
+(Network UPS Tools) to automatically send Wake-on-LAN (WOL) packets to
+client systems after a power outage.
+
+This helps reboot systems automatically after a controlled shutdown
+caused by a power loss -- especially useful for home labs, small servers,
+and media boxes. Runs as a standalone Python service or Docker container.
+
+* "wol"... "nut"... get it? :)
+
+
 MQTT
 ----
 
