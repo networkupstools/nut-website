@@ -296,6 +296,29 @@ See also: http://knut.prynych.cz/
 Other software projects
 -----------------------
 
+[[nut-whatsapp]]
+link:https://arabybot.com/integrations/nut?lang=en[nut-whatsapp]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A `NOTIFYCMD` for `upsmon` that sends WhatsApp messages: when the power goes,
+with the battery charge and runtime, and when it is back, with the length of
+the outage. Outages shorter than a minute are ignored, and the state is kept
+over a shutdown. One Python 3 file without other packages, MIT license, with
+messages in English, Arabic and French.
+
+The messages go through ArabyBot, a paid service on the official WhatsApp
+Business API.
+
+[[power-log]]
+link:https://arabyhost.com/en/guides/power-outage-log-nut/[Power Log]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A small PHP page for ordinary web hosting, outside the building that loses its
+power. A shell script next to NUT reads `upsc` once a minute and reports to it.
+The page shows whether the power is on and draws the outages of the last 30
+days; outages that also took the network down are sent later. No database,
+MIT license, in English, Arabic and French.
+
 [[42ITy]]
 link:http://42ity.org[42ITy(TM)]
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
